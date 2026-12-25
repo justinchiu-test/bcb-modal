@@ -60,7 +60,7 @@ gensim
 sympy
 pyfakefs
 textblob
-docxtpl
+docform>=1.1.0
 statsmodels
 pyquery
 holidays
